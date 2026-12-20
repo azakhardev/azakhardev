@@ -43,7 +43,7 @@ ___
 ### 🏆 Featured Projects
 
 * 💻 **[Personal Website](http://www.zakharchenkoartem.cz)** – Next.js portfolio.
-* 🎨 **Design System** – Reusable framework for UI/UX consistency.
+* 🎨 **[Design System](https://storybook.zakharchenkoartem.cz/)** – Reusable framework for UI/UX consistency.
 * 🔄 **Loop** – Advanced architecture and backend efficiency.
 * 🐳 **EventHub** – Dockerized app with automated CI/CD.
 
